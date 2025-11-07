@@ -6,7 +6,7 @@ SHIFT : B
 Tampilan : 
 <img width="400"  alt="Screenshot_1762519214" src="https://github.com/user-attachments/assets/cd21b428-967f-4917-bb1f-e8ba29ce53d3" />
 
-<img width="1080" height="2400" alt="Screenshot_1762519227" src="https://github.com/user-attachments/assets/9d869b47-4c0b-40ab-beb0-138fd4d951f0" />
+<img width="400" alt="Screenshot_1762519227" src="https://github.com/user-attachments/assets/9d869b47-4c0b-40ab-beb0-138fd4d951f0" />
 
 
 Alur Aplikasi
